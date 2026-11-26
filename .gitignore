@@ -24,8 +24,9 @@ logs/
 *.pth
 *.ckpt
 
-# Local datasets and weights; keep placeholders
-/datasets/*
-!/datasets/.gitkeep
-/checkpoints/*
-!/checkpoints/.gitkeep
+# Local datasets and checkpoints
+/data/
+/datasets/
+/checkpoints/
+*.npz
+*.npy
