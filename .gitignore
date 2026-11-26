@@ -1,0 +1,31 @@
+# Python build products and local environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.env
+.env.*
+
+# Local caches, editor settings, and training outputs
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+outputs/
+runs/
+logs/
+*.pt
+*.pth
+*.ckpt
+
+# Local datasets and weights; keep placeholders
+/datasets/*
+!/datasets/.gitkeep
+/checkpoints/*
+!/checkpoints/.gitkeep
